@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ A Very Special Surprise ✨</title>
+    <meta name="description" content="A premium interactive birthday greeting experience.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="bg-canvas"></div>
+    <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+    <main class="container">
+        <section id="landing-section">
+            <h1 id="title">🎂 Happy Birthday!</h1>
+            <p id="subtitle">The universe has a special message waiting for you today...</p>
+            <div class="input-container">
+                <input type="text" id="user-name-input" placeholder="Enter your name..." autocomplete="off">
+            </div>
+            <button class="btn-open" onclick="app.showGift()">Open Your Gift</button>
+        </section>
+
+        <section id="delivery-section" class="delivery-section">
+            <div class="delivery-hand">
+                <img src="assets/hand.png" alt="Delivering Gift" class="hand-img">
+            </div>
+        </section>
+
+        <section id="gift-section" class="hidden">
+            <div class="gift-reveal">
+                <img src="assets/gift.png" alt="Mystery Gift" class="gift-box-img" onclick="app.openGift()">
+                <div id="message" class="message">
+                    <p>💖 <strong>You are truly one of a kind!</strong> 💖</p>
+                    <p>May your year be filled with as much joy, love, and magic as you bring into the world. 🎉✨</p>
+                    <p>Stay amazing!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
